@@ -26,17 +26,3 @@ observability, and release tooling.
 [Read the documentation](https://greaveselliott.github.io/MARS/)
 · [Explore the source](https://github.com/greaveselliott/MARS)
 · [Join a discussion](https://github.com/greaveselliott/MARS/discussions)
-
-## Working principles
-
-- Git is the durable source of intent, decisions, and evidence.
-- Agent authority should be explicit, bounded, and reviewable.
-- Delivery claims should be backed by reproducible checks.
-- Public artifacts should be safe to inspect from the first commit.
-
-Earlier public work spans React, TypeScript, Firebase, WordPress, and browser
-interfaces. Older experiments remain available as archived context rather than
-maintained recommendations.
-
-For bugs, ideas, and contributions, use the issue, discussion, and security
-channels documented in the relevant repository.
