@@ -1,9 +1,6 @@
 # Elliott Greaves
 
-I build open-source systems for governed AI-assisted software delivery.
-
-I am a software engineer in London working mostly in Go on agent runtimes,
-repository-owned workflows, and reproducible delivery evidence.
+I am building [MARS-3](https://github.com/greaveselliott/MARS-3).
 
 ## Current focus
 
