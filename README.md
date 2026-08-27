@@ -1,4 +1,4 @@
-Hi, I'm building [MARS-3](https://github.com/greaveselliott/MARS-3), an open-source
+I'm building [MARS-3](https://github.com/greaveselliott/MARS-3), an open-source
 software factory for coding agents. It's early, and I'm working through the
 foundations and design in public.
 
