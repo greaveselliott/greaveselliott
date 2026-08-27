@@ -1,7 +1,8 @@
 # Elliott Greaves
 
-I am building [MARS-3](https://github.com/greaveselliott/MARS-3), a public-first
-software factory for governed, provider-agnostic coding agents.
+I'm building [MARS-3](https://github.com/greaveselliott/MARS-3), an open-source
+software factory for coding agents. It's early, and I'm working through the
+foundations and design in public.
 
 [Foundation](https://github.com/greaveselliott/MARS-3/blob/main/docs/product-specs/foundation.md)
 · [Design decisions](https://github.com/greaveselliott/MARS-3/tree/main/docs/design-docs)
@@ -10,9 +11,9 @@ software factory for governed, provider-agnostic coding agents.
 
 ## MARS
 
-[MARS](https://github.com/greaveselliott/MARS) is the earlier self-hosted
-implementation: a Go CLI with local inference, repo-owned agent workflows,
-observability, and release tooling.
+[MARS](https://github.com/greaveselliott/MARS) is the earlier version — a
+self-hosted Go CLI for local models, repo-based agent workflows, observability,
+and releases.
 
 [Documentation](https://greaveselliott.github.io/MARS/)
 · [Source](https://github.com/greaveselliott/MARS)
