@@ -1,6 +1,6 @@
 I'm building [MARS-3](https://github.com/greaveselliott/MARS-3), an open-source
 software factory for coding agents. It's early, and I'm working through the
-foundations and design in public.
+foundations and design.
 
 [Foundation](https://github.com/greaveselliott/MARS-3/blob/main/docs/product-specs/foundation.md)
 · [Design decisions](https://github.com/greaveselliott/MARS-3/tree/main/docs/design-docs)
